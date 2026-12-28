@@ -1,14 +1,14 @@
 {
-  "name": "eventure",
-  "displayName": "Eventure",
-  "version": "1.0.1",
+  "name": "eventure-nu",
+  "displayName": "Eventure.nu",
+  "version": "1.0.2",
   "description": "Plan a party, dinner or other private event from a chat, and see who is coming and what is left to do. Works with your Eventure account.",
   "author": { "name": "David Vickhoff", "url": "https://eventure.nu" },
   "homepage": "https://eventure.nu",
   "repository": "https://github.com/vickhoff/eventure-plugin",
   "license": "MIT",
   "keywords": ["events", "party", "invitations", "rsvp", "guests", "hosting"],
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://github.com/vickhoff/eventure-plugin#readme",
   "supportUrl": "https://github.com/vickhoff/eventure-plugin#help",
   "privacyPolicyUrl": "https://eventure.nu/integritet?lang=en"

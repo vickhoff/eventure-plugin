@@ -1,4 +1,4 @@
-# Eventure for Claude
+# Eventure.nu for Claude
 
 Plan a party, a dinner or another private event by talking to Claude, and follow up on it as the replies come in. The plugin connects Claude to your account in [Eventure](https://eventure.nu), a free web app for private hosts, in Swedish, English and Norwegian.
 
