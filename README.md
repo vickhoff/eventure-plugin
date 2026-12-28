@@ -19,10 +19,18 @@ Plan a party, a dinner or another private event by talking to Claude, and follow
 ## Get started
 
 1. Create a free account at [eventure.nu](https://eventure.nu) and verify your email.
-2. Install the plugin and connect Eventure under its connectors.
+2. Install the plugin and connect Eventure under its connectors. To use only the connector, add `https://eventure.nu/mcp` as a custom connector in [Claude's connector settings](https://claude.ai/customize/connectors).
 3. Sign in and approve the connection.
 
 You end the connection whenever you like, on your account page in Eventure. It also ends after 90 days without use.
+
+## Tools
+
+- **Reads:** list your events, read an event, list guests, read the coach's tips.
+- **Creates:** a draft event, a post with or without a list, a new list item.
+- **Changes:** an event's details, a post you wrote, the name of a list item.
+
+Times are in Swedish time (Europe/Stockholm).
 
 ## What Claude cannot do
 
