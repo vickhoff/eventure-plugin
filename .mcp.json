@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "eventure": {
+      "type": "http",
+      "url": "https://eventure.nu/mcp"
+    }
+  }
+}

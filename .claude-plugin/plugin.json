@@ -1,0 +1,13 @@
+{
+  "name": "eventure",
+  "displayName": "Eventure",
+  "version": "1.0.0",
+  "description": "Plan a party, dinner or other private event from a chat, and see who is coming and what is left to do. Works with your Eventure account.",
+  "author": { "name": "David Vickhoff", "url": "https://eventure.nu" },
+  "homepage": "https://eventure.nu",
+  "license": "MIT",
+  "keywords": ["events", "party", "invitations", "rsvp", "guests", "hosting"],
+  "icon": "./icon.png",
+  "supportUrl": "https://eventure.nu/integritet?lang=en",
+  "privacyPolicyUrl": "https://eventure.nu/integritet?lang=en"
+}
